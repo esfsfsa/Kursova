@@ -1,0 +1,657 @@
+{
+  "bot": {
+    "threshold": 0.8,
+    "answered": 0.8722222222222222,
+    "accuracy_answered": 0.9363057324840764,
+    "oos_rejected": 0.7333333333333333
+  },
+  "finetuned_pairs": [
+    {
+      "true": "compromised_card",
+      "pred": "lost_or_stolen_card",
+      "count": 5
+    },
+    {
+      "true": "card_swallowed",
+      "pred": "lost_or_stolen_card",
+      "count": 2
+    },
+    {
+      "true": "card_arrival",
+      "pred": "card_delivery_estimate",
+      "count": 1
+    },
+    {
+      "true": "card_arrival",
+      "pred": "lost_or_stolen_card",
+      "count": 1
+    },
+    {
+      "true": "card_delivery_estimate",
+      "pred": "card_arrival",
+      "count": 1
+    }
+  ],
+  "finetuned_errors": [
+    {
+      "text": "Чекаю на картку довше, ніж мало бути.",
+      "true": "card_arrival",
+      "pred": "card_delivery_estimate",
+      "confidence": 0.9701
+    },
+    {
+      "text": "Я ще не отримав картку, вона загубилась?",
+      "true": "card_arrival",
+      "pred": "lost_or_stolen_card",
+      "confidence": 0.9298
+    },
+    {
+      "text": "Коли я можу очікувати на отримання нової картки?",
+      "true": "card_delivery_estimate",
+      "pred": "card_arrival",
+      "confidence": 0.9724
+    },
+    {
+      "text": "Якось так вийшло, що картки в мене немає. Що робити?",
+      "true": "lost_or_stolen_card",
+      "pred": "card_arrival",
+      "confidence": 0.4419
+    },
+    {
+      "text": "Чи можу я через застосунок заморозити картку й оскаржити шахрайство?",
+      "true": "compromised_card",
+      "pred": "lost_or_stolen_card",
+      "confidence": 0.3227
+    },
+    {
+      "text": "Мою картку скомпрометовано",
+      "true": "compromised_card",
+      "pred": "lost_or_stolen_card",
+      "confidence": 0.9557
+    },
+    {
+      "text": "Чи можу я прямо зараз заморозити картку?",
+      "true": "compromised_card",
+      "pred": "lost_or_stolen_card",
+      "confidence": 0.9686
+    },
+    {
+      "text": "Як заморозити картку через застосунок?",
+      "true": "compromised_card",
+      "pred": "lost_or_stolen_card",
+      "confidence": 0.888
+    },
+    {
+      "text": "Заморозьте мій рахунок, його зламали.",
+      "true": "compromised_card",
+      "pred": "lost_or_stolen_card",
+      "confidence": 0.6648
+    },
+    {
+      "text": "Чи можна в застосунку заморозити рахунок і оскаржити шахрайство?",
+      "true": "compromised_card",
+      "pred": "transaction_charged_twice",
+      "confidence": 0.3412
+    },
+    {
+      "text": "Я знімав кошти й не зміг забрати картку назад.",
+      "true": "card_swallowed",
+      "pred": "lost_or_stolen_card",
+      "confidence": 0.473
+    },
+    {
+      "text": "Знімав готівку і не можу отримати картку назад.",
+      "true": "card_swallowed",
+      "pred": "declined_cash_withdrawal",
+      "confidence": 0.8077
+    },
+    {
+      "text": "Чи є спосіб забрати мою картку з автомата?",
+      "true": "card_swallowed",
+      "pred": "lost_or_stolen_card",
+      "confidence": 0.7934
+    },
+    {
+      "text": "Скільки часу виконуватиметься моя операція?",
+      "true": "transfer_not_received_by_recipient",
+      "pred": "card_delivery_estimate",
+      "confidence": 0.8998
+    },
+    {
+      "text": "скільки йдуть грошові перекази?",
+      "true": "transfer_not_received_by_recipient",
+      "pred": "transfer_timing",
+      "confidence": 0.9681
+    },
+    {
+      "text": "операція не вдалася?",
+      "true": "transfer_not_received_by_recipient",
+      "pred": "declined_card_payment",
+      "confidence": 0.8355
+    }
+  ],
+  "per_class_f1": {
+    "card_arrival": 0.8666666666666667,
+    "card_delivery_estimate": 0.9032258064516129,
+    "lost_or_stolen_card": 0.7567567567567568,
+    "compromised_card": 0.75,
+    "card_swallowed": 0.8888888888888888,
+    "declined_card_payment": 0.967741935483871,
+    "declined_cash_withdrawal": 0.967741935483871,
+    "transaction_charged_twice": 0.967741935483871,
+    "transfer_not_received_by_recipient": 0.8888888888888888,
+    "transfer_timing": 0.967741935483871,
+    "change_pin": 1.0,
+    "pin_blocked": 1.0
+  },
+  "ci_vs_tfidf": [
+    -0.019758636348310245,
+    0.05516685300079438
+  ],
+  "prompt": {
+    "zero_shot": {
+      "diff_vs_seeds": [
+        0.1550328382723264,
+        0.1199269938547467,
+        0.14225918860351539
+      ],
+      "ci": [
+        0.0977285540521333,
+        0.22392564204783974
+      ],
+      "pairs": [
+        {
+          "true": "card_delivery_estimate",
+          "pred": "transfer_timing",
+          "count": 5
+        },
+        {
+          "true": "card_swallowed",
+          "pred": "lost_or_stolen_card",
+          "count": 5
+        },
+        {
+          "true": "transfer_not_received_by_recipient",
+          "pred": "transfer_timing",
+          "count": 5
+        },
+        {
+          "true": "card_delivery_estimate",
+          "pred": "card_arrival",
+          "count": 4
+        },
+        {
+          "true": "transaction_charged_twice",
+          "pred": "declined_card_payment",
+          "count": 3
+        }
+      ],
+      "only_finetuned_right": [
+        {
+          "text": "Досі чекаю на доставку нової картки, чому так довго?",
+          "true": "card_arrival",
+          "finetuned": "card_arrival",
+          "prompt": "card_delivery_estimate"
+        },
+        {
+          "text": "Чому мою картку не доставили?",
+          "true": "card_arrival",
+          "finetuned": "card_arrival",
+          "prompt": "card_delivery_estimate"
+        },
+        {
+          "text": "Уже 2 тижні, а картки в мене немає. Що мені робити?",
+          "true": "card_arrival",
+          "finetuned": "card_arrival",
+          "prompt": "lost_or_stolen_card"
+        },
+        {
+          "text": "Скільки часу йтиме картка?",
+          "true": "card_delivery_estimate",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "transfer_timing"
+        },
+        {
+          "text": "Просто цікаво, коли моя картка буде в мене.",
+          "true": "card_delivery_estimate",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "card_arrival"
+        },
+        {
+          "text": "Скільки триває відправлення до адреси у США?",
+          "true": "card_delivery_estimate",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "transfer_timing"
+        },
+        {
+          "text": "Чи можна доставити її в певний час?",
+          "true": "card_delivery_estimate",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "transfer_timing"
+        },
+        {
+          "text": "Скільки часу треба, щоб доставити щось у США?",
+          "true": "card_delivery_estimate",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "transfer_timing"
+        },
+        {
+          "text": "Відправте мою картку, щойно зможете.",
+          "true": "card_delivery_estimate",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "card_arrival"
+        },
+        {
+          "text": "Мені швидко потрібна картка",
+          "true": "card_delivery_estimate",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "card_arrival"
+        },
+        {
+          "text": "Яка різниця між стандартною та експрес-доставкою?",
+          "true": "card_delivery_estimate",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "transfer_timing"
+        },
+        {
+          "text": "Гадаю, мою кредитну картку вкрали.",
+          "true": "lost_or_stolen_card",
+          "finetuned": "lost_or_stolen_card",
+          "prompt": "compromised_card"
+        },
+        {
+          "text": "Як повернути картку після того, як банкомат її затягнув?",
+          "true": "card_swallowed",
+          "finetuned": "card_swallowed",
+          "prompt": "lost_or_stolen_card"
+        },
+        {
+          "text": "Банкомат Metro Bank на вулиці Хай-стріт Кенсінгтон проковтнув картку. Як її повернути?",
+          "true": "card_swallowed",
+          "finetuned": "card_swallowed",
+          "prompt": "lost_or_stolen_card"
+        },
+        {
+          "text": "Банкомат конфіскував мою картку. Як мені її повернути?",
+          "true": "card_swallowed",
+          "finetuned": "card_swallowed",
+          "prompt": "lost_or_stolen_card"
+        },
+        {
+          "text": "Банкомат не віддав картку!",
+          "true": "card_swallowed",
+          "finetuned": "card_swallowed",
+          "prompt": "declined_card_payment"
+        },
+        {
+          "text": "Банкомат не хоче повертати мені картку.",
+          "true": "card_swallowed",
+          "finetuned": "card_swallowed",
+          "prompt": "declined_card_payment"
+        },
+        {
+          "text": "Банкомат украв мою картку.",
+          "true": "card_swallowed",
+          "finetuned": "card_swallowed",
+          "prompt": "lost_or_stolen_card"
+        },
+        {
+          "text": "Моя картка досі в банкоматі",
+          "true": "card_swallowed",
+          "finetuned": "card_swallowed",
+          "prompt": "card_arrival"
+        },
+        {
+          "text": "Моя операція в банкоматі була неуспішною.",
+          "true": "declined_cash_withdrawal",
+          "finetuned": "declined_cash_withdrawal",
+          "prompt": "declined_card_payment"
+        },
+        {
+          "text": "Чи є причина, чому банкомат відхилив мою операцію?",
+          "true": "declined_cash_withdrawal",
+          "finetuned": "declined_cash_withdrawal",
+          "prompt": "declined_card_payment"
+        },
+        {
+          "text": "Платіж списали двічі, як це виправити?",
+          "true": "transaction_charged_twice",
+          "finetuned": "transaction_charged_twice",
+          "prompt": "declined_card_payment"
+        },
+        {
+          "text": "У мене відображається дублікат платежу",
+          "true": "transaction_charged_twice",
+          "finetuned": "transaction_charged_twice",
+          "prompt": "declined_card_payment"
+        },
+        {
+          "text": "Чому за ресторан з мене беруть двічі?",
+          "true": "transaction_charged_twice",
+          "finetuned": "transaction_charged_twice",
+          "prompt": "declined_card_payment"
+        },
+        {
+          "text": "Скільки чекати, поки друг отримає мій переказ?",
+          "true": "transfer_not_received_by_recipient",
+          "finetuned": "transfer_not_received_by_recipient",
+          "prompt": "transfer_timing"
+        },
+        {
+          "text": "Я все ще чекаю на завершення операції.",
+          "true": "transfer_not_received_by_recipient",
+          "finetuned": "transfer_not_received_by_recipient",
+          "prompt": "card_arrival"
+        },
+        {
+          "text": "За скільки переказ доходить до отримувача?",
+          "true": "transfer_not_received_by_recipient",
+          "finetuned": "transfer_not_received_by_recipient",
+          "prompt": "transfer_timing"
+        },
+        {
+          "text": "Як отримувач може побачити мій грошовий переказ?",
+          "true": "transfer_not_received_by_recipient",
+          "finetuned": "transfer_not_received_by_recipient",
+          "prompt": "transfer_timing"
+        },
+        {
+          "text": "Яка приблизна дата надходження, якщо я терміново переказав щось до Китаю?",
+          "true": "transfer_timing",
+          "finetuned": "transfer_timing",
+          "prompt": "card_delivery_estimate"
+        },
+        {
+          "text": "Як розблокувати PIN?",
+          "true": "pin_blocked",
+          "finetuned": "pin_blocked",
+          "prompt": "change_pin"
+        },
+        {
+          "text": "Чи можу я знову активувати PIN?",
+          "true": "pin_blocked",
+          "finetuned": "pin_blocked",
+          "prompt": "change_pin"
+        }
+      ],
+      "only_prompt_right": [
+        {
+          "text": "Чекаю на картку довше, ніж мало бути.",
+          "true": "card_arrival",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "card_arrival"
+        },
+        {
+          "text": "Я ще не отримав картку, вона загубилась?",
+          "true": "card_arrival",
+          "finetuned": "lost_or_stolen_card",
+          "prompt": "card_arrival"
+        },
+        {
+          "text": "Якось так вийшло, що картки в мене немає. Що робити?",
+          "true": "lost_or_stolen_card",
+          "finetuned": "card_arrival",
+          "prompt": "lost_or_stolen_card"
+        },
+        {
+          "text": "Мою картку скомпрометовано",
+          "true": "compromised_card",
+          "finetuned": "lost_or_stolen_card",
+          "prompt": "compromised_card"
+        },
+        {
+          "text": "Як заморозити картку через застосунок?",
+          "true": "compromised_card",
+          "finetuned": "lost_or_stolen_card",
+          "prompt": "compromised_card"
+        }
+      ]
+    },
+    "few_shot": {
+      "diff_vs_seeds": [
+        0.14268569017718047,
+        0.10757984575960078,
+        0.12991204050836946
+      ],
+      "ci": [
+        0.08294166472603269,
+        0.2093576831190051
+      ],
+      "pairs": [
+        {
+          "true": "card_swallowed",
+          "pred": "declined_cash_withdrawal",
+          "count": 6
+        },
+        {
+          "true": "card_delivery_estimate",
+          "pred": "transfer_timing",
+          "count": 5
+        },
+        {
+          "true": "transfer_not_received_by_recipient",
+          "pred": "transfer_timing",
+          "count": 5
+        },
+        {
+          "true": "card_delivery_estimate",
+          "pred": "card_arrival",
+          "count": 4
+        },
+        {
+          "true": "declined_cash_withdrawal",
+          "pred": "declined_card_payment",
+          "count": 3
+        }
+      ],
+      "only_finetuned_right": [
+        {
+          "text": "Досі чекаю на доставку нової картки, чому так довго?",
+          "true": "card_arrival",
+          "finetuned": "card_arrival",
+          "prompt": "card_delivery_estimate"
+        },
+        {
+          "text": "Чому мою картку не доставили?",
+          "true": "card_arrival",
+          "finetuned": "card_arrival",
+          "prompt": "declined_card_payment"
+        },
+        {
+          "text": "Просто цікаво, коли моя картка буде в мене.",
+          "true": "card_delivery_estimate",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "card_arrival"
+        },
+        {
+          "text": "можна вибрати дату доставки?",
+          "true": "card_delivery_estimate",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "transfer_timing"
+        },
+        {
+          "text": "Скільки триває відправлення до адреси у США?",
+          "true": "card_delivery_estimate",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "transfer_timing"
+        },
+        {
+          "text": "Чи можна доставити її в певний час?",
+          "true": "card_delivery_estimate",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "transfer_timing"
+        },
+        {
+          "text": "Скільки часу треба, щоб доставити щось у США?",
+          "true": "card_delivery_estimate",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "transfer_timing"
+        },
+        {
+          "text": "Відправте мою картку, щойно зможете.",
+          "true": "card_delivery_estimate",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "card_arrival"
+        },
+        {
+          "text": "Мені швидко потрібна картка",
+          "true": "card_delivery_estimate",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "card_arrival"
+        },
+        {
+          "text": "Яка різниця між стандартною та експрес-доставкою?",
+          "true": "card_delivery_estimate",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "transfer_timing"
+        },
+        {
+          "text": "Гадаю, мою кредитну картку вкрали.",
+          "true": "lost_or_stolen_card",
+          "finetuned": "lost_or_stolen_card",
+          "prompt": "compromised_card"
+        },
+        {
+          "text": "Допоможіть! Банкомат не віддає мені картку.",
+          "true": "card_swallowed",
+          "finetuned": "card_swallowed",
+          "prompt": "declined_cash_withdrawal"
+        },
+        {
+          "text": "Банкомат конфіскував мою картку. Як мені її повернути?",
+          "true": "card_swallowed",
+          "finetuned": "card_swallowed",
+          "prompt": "lost_or_stolen_card"
+        },
+        {
+          "text": "Банкомат не віддав картку!",
+          "true": "card_swallowed",
+          "finetuned": "card_swallowed",
+          "prompt": "declined_cash_withdrawal"
+        },
+        {
+          "text": "Банкомат не хоче повертати мені картку.",
+          "true": "card_swallowed",
+          "finetuned": "card_swallowed",
+          "prompt": "declined_cash_withdrawal"
+        },
+        {
+          "text": "Моя картка досі в банкоматі",
+          "true": "card_swallowed",
+          "finetuned": "card_swallowed",
+          "prompt": "declined_card_payment"
+        },
+        {
+          "text": "Моя операція в банкоматі була неуспішною.",
+          "true": "declined_cash_withdrawal",
+          "finetuned": "declined_cash_withdrawal",
+          "prompt": "declined_card_payment"
+        },
+        {
+          "text": "Зняття відхилено, не розумію, чому так сталося.",
+          "true": "declined_cash_withdrawal",
+          "finetuned": "declined_cash_withdrawal",
+          "prompt": "declined_card_payment"
+        },
+        {
+          "text": "Чи є причина, чому банкомат відхилив мою операцію?",
+          "true": "declined_cash_withdrawal",
+          "finetuned": "declined_cash_withdrawal",
+          "prompt": "declined_card_payment"
+        },
+        {
+          "text": "Чому за ресторан з мене беруть двічі?",
+          "true": "transaction_charged_twice",
+          "finetuned": "transaction_charged_twice",
+          "prompt": "declined_card_payment"
+        },
+        {
+          "text": "Скільки чекати, поки друг отримає мій переказ?",
+          "true": "transfer_not_received_by_recipient",
+          "finetuned": "transfer_not_received_by_recipient",
+          "prompt": "transfer_timing"
+        },
+        {
+          "text": "Я все ще чекаю на завершення операції.",
+          "true": "transfer_not_received_by_recipient",
+          "finetuned": "transfer_not_received_by_recipient",
+          "prompt": "transaction_charged_twice"
+        },
+        {
+          "text": "Щойно надіслав гроші, але в отримувача вони не відображаються.",
+          "true": "transfer_not_received_by_recipient",
+          "finetuned": "transfer_not_received_by_recipient",
+          "prompt": "transaction_charged_twice"
+        },
+        {
+          "text": "За скільки переказ доходить до отримувача?",
+          "true": "transfer_not_received_by_recipient",
+          "finetuned": "transfer_not_received_by_recipient",
+          "prompt": "transfer_timing"
+        },
+        {
+          "text": "Як отримувач може побачити мій грошовий переказ?",
+          "true": "transfer_not_received_by_recipient",
+          "finetuned": "transfer_not_received_by_recipient",
+          "prompt": "transfer_timing"
+        },
+        {
+          "text": "за скільки перекази відображаються на балансі",
+          "true": "transfer_timing",
+          "finetuned": "transfer_timing",
+          "prompt": "transaction_charged_twice"
+        },
+        {
+          "text": "Як розблокувати PIN?",
+          "true": "pin_blocked",
+          "finetuned": "pin_blocked",
+          "prompt": "change_pin"
+        },
+        {
+          "text": "Чи можу я знову активувати PIN?",
+          "true": "pin_blocked",
+          "finetuned": "pin_blocked",
+          "prompt": "change_pin"
+        },
+        {
+          "text": "Чи можна розблокувати картку через застосунок?",
+          "true": "pin_blocked",
+          "finetuned": "pin_blocked",
+          "prompt": "change_pin"
+        }
+      ],
+      "only_prompt_right": [
+        {
+          "text": "Чекаю на картку довше, ніж мало бути.",
+          "true": "card_arrival",
+          "finetuned": "card_delivery_estimate",
+          "prompt": "card_arrival"
+        },
+        {
+          "text": "Я ще не отримав картку, вона загубилась?",
+          "true": "card_arrival",
+          "finetuned": "lost_or_stolen_card",
+          "prompt": "card_arrival"
+        },
+        {
+          "text": "Якось так вийшло, що картки в мене немає. Що робити?",
+          "true": "lost_or_stolen_card",
+          "finetuned": "card_arrival",
+          "prompt": "lost_or_stolen_card"
+        },
+        {
+          "text": "Мою картку скомпрометовано",
+          "true": "compromised_card",
+          "finetuned": "lost_or_stolen_card",
+          "prompt": "compromised_card"
+        },
+        {
+          "text": "Чи можна в застосунку заморозити рахунок і оскаржити шахрайство?",
+          "true": "compromised_card",
+          "finetuned": "transaction_charged_twice",
+          "prompt": "compromised_card"
+        }
+      ]
+    }
+  }
+}

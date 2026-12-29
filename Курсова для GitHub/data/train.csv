@@ -1,0 +1,361 @@
+﻿id,text,intent,text_en
+1,"Чи є трек-номер у картки, яку ви мені надіслали?",card_arrival,Does the card you sent have a tracking number?
+2,Мою нову картку досі не доставили додому. Що відбувається?,card_arrival,My new card has not been delivered to my home yet. What is going on?
+3,"Чи можу я відстежити картку, яку мені щойно відправили?",card_arrival,Can I track the card that was just sent to me?
+4,Як відстежити доставку моєї картки?,card_arrival,How can I track my card's delivery?
+5,Чому я досі не отримав нову картку?,card_arrival,Why haven't I gotten my new card?
+6,"Хочу відстежити картку, яку ви мені надіслали.",card_arrival,I would like to track the card you sent to me.
+7,максимум скільки днів їде кур'єр?,card_arrival,maximum how many days get the courier?
+8,Я так і не отримав свою нову картку.,card_arrival,I haven't gotten my new card.
+9,З якої причини моя нова картка не прийшла?,card_arrival,What's the reason my new card hasn't come?
+10,"Де моя нова картка, якщо я її ще не отримав?",card_arrival,Where is my new card if I haven't received it yet?
+11,Я все ще чекаю на нову картку.,card_arrival,I'm still waiting for my new card.
+12,Можете відстежити мою картку?,card_arrival,Can you track my card for me?
+13,Скільки часу відправляють нову картку?,card_arrival,How long does it take for a new card to ship?
+14,"Замовив картку, а її досі немає",card_arrival,I ordered my card but it still isn't here
+15,"Минув тиждень, як ви випустили мені картку, а я її не отримав. Чекати далі?",card_arrival,It's been a week since you issued me a card and I still didn't get it. Should I keep waiting?
+16,"Підкажіть, чи можна відстежити картку, яку ви мені надіслали?",card_arrival,Can you tell me if I can track the card you sent me?
+17,У вас є номер для відстеження відправленої мені картки?,card_arrival,Do you have a tracking number for the card I was sent?
+18,Кредитна картка поштою так і не прийшла.,card_arrival,I haven't gotten my credit card in the mail.
+19,Скільки часу мені чекати на отримання нової картки?,card_arrival,How long does it take for me to get my new card?
+20,"Минуло два тижні, а картки немає, що мені робити?",card_arrival,"It's been two weeks and I haven't gotten my card, what do I do?"
+21,Яка очікувана дата доставки моєї картки?,card_arrival,What is the expected delivery date for my card?
+22,"Що таке, де моя нова картка?",card_arrival,"What's go on, where is my new card?"
+23,Як мені відстежити надіслану вами картку?,card_arrival,How do I track the card you sent me?
+24,"Мені треба відстежити картку, яку мені відправили.",card_arrival,I need to track the card sent to me.
+25,"Скільки ще чекати, поки прийде моя нова картка?",card_arrival,How long until my new card gets here?
+26,Чи є трек-номер для щойно відправленої картки?,card_arrival,Is a tracking number available for the card that was just sent?
+27,Картка поштою ще не надійшла,card_arrival,I still haven't received my card in the mail
+28,Два тижні тому замовив нову картку. Її немає. Що робити?,card_arrival,2 weeks ago I ordered my new card. It isn't here. What should I do?
+29,Чи є трек-номер на картку?,card_arrival,Is there a tracking number for the card?
+30,"Чи є трек-номер картки, яку ви відправили мені?",card_arrival,Is there a tracking number for the card you sent me?
+31,Коли прийде моя картка? Вона потрібна мені якнайшвидше!,card_delivery_estimate,When will my card come? I need it as soon as possible!
+32,Надішліть мені картку зараз же! Терміново,card_delivery_estimate,Send me my card now! ASAP
+33,Чи можна прискорити доставку моєї картки?,card_delivery_estimate,Can I get my card fast tracked?
+34,За скільки мені надішлють картку поштою?,card_delivery_estimate,How long will it take to have my card mailed to me?
+35,Який термін доставки до США?,card_delivery_estimate,What is the wait time for delivery to the US?
+36,Коли це доставлять?,card_delivery_estimate,When will it get delivered?
+37,Скільки воно до мене йтиме?,card_delivery_estimate,How long will this take to get to me?
+38,"відправляю картку експрес-доставкою в сша, скільки це займе",card_delivery_estimate,"i am express delivering my card to the us, how long will that take"
+39,Чи можна доставити її на конкретну дату?,card_delivery_estimate,Can I have it delivered on a specific date?
+40,Коли мені очікувати на картку?,card_delivery_estimate,When can I expect my card to arrive?
+41,"Якщо мені потрібна доставка в певний день, ви можете це влаштувати?",card_delivery_estimate,"If I need delivery on a certain day, is that something that could be accommodated?"
+42,Скільки часу займе доставка в США?,card_delivery_estimate,How long will it take to deliver to the US?
+43,можете надіслати картку експресом?,card_delivery_estimate,can you express my card to me?
+44,"скільки чекати на картку, я дуже поспішаю",card_delivery_estimate,how long does it take to get my card i am in a rush
+45,Чи можна доставити саме в певну дату?,card_delivery_estimate,Can it specifically be delivered on a certain date?
+46,"Боюся, що картка загубилась на пошті. Скільки зазвичай триває доставка?",card_delivery_estimate,I'm worried my card might be lost in the mail? How long does it usually take to arrive?
+47,"Мені потрібно, щоб картку доставили швидко",card_delivery_estimate,I need my card to be delivered fast
+48,Як я отримаю свою картку?,card_delivery_estimate,How will I get my card?
+49,Чи можлива доставка на певну дату?,card_delivery_estimate,Can it be delivered on a certain date?
+50,"Хочу бути впевненим, що її доставлять у визначений день.",card_delivery_estimate,I would like to make sure it is delivered on a certain date.
+51,Скільки йде доставка до США?,card_delivery_estimate,How long is delivery to the US?
+52,Картка потрібна мені найближчим часом.,card_delivery_estimate,I need my card soon.
+53,Скільки триває доставка в США?,card_delivery_estimate,How long is a delivery to the US?
+54,"Картки ще немає, скільки зазвичай на неї чекають?",card_delivery_estimate,"I haven't received my card yet, how long does it normally take?"
+55,"Мені треба, щоб картку доставили якомога швидше.",card_delivery_estimate,I need my card delivered as soon as possible.
+56,Коли слід чекати на прибуття картки?,card_delivery_estimate,When should I expect my card to arrive?
+57,"Якщо доставляти до США, скільки це триватиме?",card_delivery_estimate,"To deliver to the US, how long will it take?"
+58,"мені потрібна експрес-доставка, якщо є така опція",card_delivery_estimate,i need to add express delivery if that's an option
+59,Скільки часу займає отримання картки?,card_delivery_estimate,How long does it take to receive my card?
+60,Який строк доставки для США?,card_delivery_estimate,What is the delivery time for US?
+61,Як замінити вкрадену картку?,lost_or_stolen_card,How do I replace a stolen card?
+62,"допоможіть, загубив картку",lost_or_stolen_card,"help, lost my card"
+63,"Здається, мою картку вкрали!",lost_or_stolen_card,I think that my card has been stolen!
+64,Чи були сьогодні якісь операції за моєю карткою?,lost_or_stolen_card,Has there been any activity on my card today?
+65,"Я не можу згадати, куди поділася моя картка",lost_or_stolen_card,I lost track of my card
+66,Хтось забрав мою картку без мого дозволу.,lost_or_stolen_card,Someone took my card without my permission.
+67,У мене вкрали гаманець разом з картками. Як заблокувати картки й замовити нову?,lost_or_stolen_card,"My wallet was stolen, along with my cards. How do I put a freeze on my cards and order a new one?"
+68,"Я не повинен платити комісію, якщо картку вкрали.",lost_or_stolen_card,A fee shouldn't apply to me if my card was stolen.
+69,"Залишив картку в ресторані, і тепер її немає.",lost_or_stolen_card,I left my card at a restaurant and now its missing.
+70,"Що робити, якщо в мене вкрали картку.",lost_or_stolen_card,What do I do if my card was stolen.
+71,Мою картку вкрали. Допоможіть!,lost_or_stolen_card,My card is stolen. Help!
+72,З ким можна поговорити про загублену картку?,lost_or_stolen_card,Who can I speak with regarding a lost card?
+73,Хтось узяв мою картку без дозволу,lost_or_stolen_card,Someone took my card without permission
+74,"Я вважаю, що мою картку викрали!",lost_or_stolen_card,I believe that my card has been stolen!
+75,"Моя картка зникла. Будь ласка, допоможіть.",lost_or_stolen_card,My card is missing. Please help.
+76,"Думаю, картку вкрали!",lost_or_stolen_card,I think my card is stolen!
+77,"Підкажіть, як негайно заморозити мою картку?",lost_or_stolen_card,Can you provide information for freezing my card immediately?
+78,"Що мені робити, якщо картку вкрадено?",lost_or_stolen_card,What do I do if my card is stolen?
+79,"Які мої дії, якщо картку вкрали?",lost_or_stolen_card,What are the steps I need to do if I have a stolen card?
+80,Як повідомити про втрату або крадіжку картки?,lost_or_stolen_card,How do I report my card as lost or stolen?
+81,Мою картку загублено! допоможіть!,lost_or_stolen_card,My card has been lost! help!
+82,"Що робити, якщо картку загубили або вкрали?",lost_or_stolen_card,What do I do if my card has been lost or stolen?
+83,"Не можу знайти картку, вона загубилась.",lost_or_stolen_card,"I can't find my card, it is lost."
+84,"боже мій, я загубила картку! що робити?",lost_or_stolen_card,oh my god I lost my card! what should I do?
+85,Не можу знайти свою картку! Що мені робити?,lost_or_stolen_card,I can't find my card! What should I do?
+86,"потрібна допомога, я загубив картку",lost_or_stolen_card,"i need help, i lost my card"
+87,Не знаходжу свою картку! Допоможете?,lost_or_stolen_card,I can't find my card! Can you help?
+88,"Здається, картка загублена. Що мені робити?",lost_or_stolen_card,I think my card is lost. What do I do?
+89,"Схоже, я загубив картку.",lost_or_stolen_card,I seem to have lost my card.
+90,"Що я можу зробити, якщо загубив картку?",lost_or_stolen_card,What can I do if I lost my card?
+91,Як зупинити шахрайство з моїм рахунком?,compromised_card,How do I stop fraud to my account?
+92,Хтось скористався моєю карткою без мого відома!,compromised_card,Somebody used my card without my knowledge!
+93,"Що робити, якщо я думаю, що хтось користується моєю карткою без дозволу?",compromised_card,What should I do if I think someone is using my card without my permission?
+94,"Думаю, хтось користується моєю карткою без мого дозволу!",compromised_card,I think someone is using my card without my permission!
+95,"Що робити, якщо я підозрюю несанкціоновані операції?",compromised_card,What should I do if I think there are unauthorized transactions?
+96,"Що робити, якщо мені здається, що моєю карткою хтось скористався?",compromised_card,What do I do if I think someone has used my card?
+97,"Схоже, хтось інший замовив щось з моєї картки, що робити?",compromised_card,"It looks like someone besides me ordered something with my card, what should I do?"
+98,Хтось міг отримати доступ до моєї картки.,compromised_card,Someone might have had access to my card.
+99,"Можливо, хтось користується моєю карткою. Що мені робити?",compromised_card,Someone might be using my card. What should I do?
+100,"Можливо, моєю карткою користується хтось, крім мене.",compromised_card,Someone besides me might be using my card.
+101,"Є операції, яких я не впізнаю. Що робити, якщо хтось користується моєю карткою?",compromised_card,There are transactions that I don't recognize. What do I do if I think someone is using my card?
+102,"У виписці є покупки, яких я не робив. Дані мого рахунку вкрали?",compromised_card,My statement shows charges for things I never purchased. Were my account details stolen?
+103,"Бачу підозрілі витрати на кредитці, яких не пам'ятаю. Що робити?",compromised_card,I sees some suspicious spending on my credit card that I don't recall I had made. What should I do?
+104,"дані моєї картки могли вкрасти, бо я не робив цих операцій",compromised_card,"my card details could be stolen, as i didnt make these transactions"
+105,карткою користується хтось інший,compromised_card,card is being used by someone else
+106,"Чи замовляти нову картку до того, як заморожу стару?",compromised_card,Should I order a new card before I freeze my original one?
+107,Як повідомити про шахрайство з карткою?,compromised_card,How do I report fraud on my card?
+108,"Я заморозив рахунок, а як замовити картку на заміну?",compromised_card,"I froze my account, but how do I order a replacement card?"
+109,"Які кроки зробити, якщо моєю карткою користується хтось інший?",compromised_card,What steps can I take if someone else is using my card?
+110,"Бачу операції, яких не впізнаю. Думаю, хтось украв мої дані.",compromised_card,I see some transactions that I don't recognize. I think someone stole my details.
+111,"Мабуть, хтось користувався моєю карткою, бо є операції, яких я не робив..",compromised_card,My card must have used my card as there are some transactions that I haven't done myself..
+112,"Хочу скасувати картку. Думаю, нею користується хтось інший.",compromised_card,I want to cancel my card. I think someone else is using it.
+113,"Я не певен, але моєю карткою може користуватися хтось інший",compromised_card,I am not sure but someone else might be using my card
+114,"У мене є невідомі операції, думаю, хтось користується моєю карткою.",compromised_card,I have transactions that I don't recognize - I think someone is using my card.
+115,"На рахунку є операції, які я не здійснював, думаю, хтось має мої дані.",compromised_card,"There are transactions that I did not make on my account, I think someone has my information."
+116,"Можливо, моєю карткою користуюся не я.",compromised_card,Someone might be using my card that is not me.
+117,Хтось зламав рахунок моєї картки.,compromised_card,Someone hacked into my cards account.
+118,"Дані моєї картки викрали, що робити?",compromised_card,"My card info was stolen, what do I do?"
+119,"боюсь, хтось міг отримати доступ до даних моєї картки.",compromised_card,am afraid someone may have gained access to the info on my card.
+120,"Що робити, якщо хтось використав мою картку без дозволу?",compromised_card,What do I do if someone used my card without my permission?
+121,"Що робити, якщо банкомат забрав мою картку?",card_swallowed,What do I do if the ATM took my card?
+122,Моя картка застрягла в банкоматі.,card_swallowed,My card got stuck in an ATM.
+123,"Банкомат не віддав мою картку, як швидко отримати нову?",card_swallowed,The bank machine didn't give my card back how do I get a new one fast?
+124,як банкомат може залишити собі мою картку і що мені робити?,card_swallowed,how can the money machine keep my card what do i need to do?
+125,Банкомат забрав мою картку.,card_swallowed,The ATM took my card.
+126,"Як повернути картку, якщо її проковтнув банкомат.",card_swallowed,How do I get my card back after the ATM swallowed it.
+127,Не можу дістати картку з банкомата.,card_swallowed,I cannot get my card out of the ATM.
+128,"як отримати нову картку, якщо банкомат її з'їв",card_swallowed,how to get new card after atm eats it
+129,"Як дістати картку з цього дурного банкомата, що її зжер?",card_swallowed,How can I get my card out of the stupid ATM that ate it?
+130,"Які кроки зробити, щоб повернути проковтнуту картку?",card_swallowed,What are the steps I should take to recover my swallowed card?
+131,"Як отримати нову картку, бо ваш банкомат проковтнув мою!",card_swallowed,How do I get a new card as your machine swallowed mine!
+132,"Що робити після того, як банкомат забрав картку.",card_swallowed,What do I do after the ATM takes my card.
+133,Чому банкомат проковтнув мою картку?,card_swallowed,Why did the ATM swallow my card?
+134,"Моя картка застрягла всередині банкомата, що робити?",card_swallowed,"My card got trapped inside an ATM, what should I do?"
+135,"Допоможіть мені, будь ласка, повернути картку.",card_swallowed,Will you please help me get my card back?
+136,Банкомат не повернув мені картку?,card_swallowed,The ATM did not give me my card back?
+137,Картка застрягла в банкоматі?,card_swallowed,My card is stuck in the ATM?
+138,Ваш автомат забрав мою картку. Як її повернути?,card_swallowed,Your machine took my card. How do I get it back?
+139,"До кого звернутися, якщо банкомат проковтнув картку?",card_swallowed,Who do I talk to about the ATM swallowing my card?
+140,"Що робити, якщо я не можу витягти картку з банкомата?",card_swallowed,What do I do if I can't get my card out of the ATM?
+141,"Допоможіть, банкомат проковтнув мою картку, що робити?",card_swallowed,"Please help, the atm swallowed my card, what do I do?"
+142,"Що мені робити, якщо картка застрягла в банкоматі?",card_swallowed,What should I do since my card is trapped in the ATM?
+143,Банкомат не повернув мою картку.,card_swallowed,An ATM machine didn't return my card.
+144,"Картка застрягла всередині банкомата, що я маю робити?",card_swallowed,"My card is stuck inside the ATM, what am I supposed to do?"
+145,Як витягти картку з банкомата?,card_swallowed,How do I get my card out of the ATM?
+146,банкомат з'їв картку,card_swallowed,atm ate my card
+147,"Як швидко забрати картку з банкомата, який її з'їв?",card_swallowed,How do I get my card back quickly from a bank machine that it?
+148,"Надішліть нову картку, мою з'їв банкомат.",card_swallowed,Please send a new card; the ATM ate mine.
+149,Я не отримав картку назад із банкомата.,card_swallowed,I didn't get my card back from the ATM.
+150,Банкомат банку не віддав мою картку. Що тепер робити?,card_swallowed,A Bank ATM did not give my card back. What do I do now?
+151,Чому мій платіж відхилено? Я платив карткою.,declined_card_payment,Why has my payment been declined? I paid by card.
+152,"Щойно отримав нову картку, спробував заплатити, а її відхилили?",declined_card_payment,I just got my new card and tried using it and it was declined?
+153,Оплата моєю карткою не працює,declined_card_payment,My payment for my card is not working
+154,"Чому ви не приймаєте мій платіж? Пробую цією карткою знов і знов, не працює.",declined_card_payment,Why won't you accept my payment? I keep trying with this card and it's not working.
+155,Мій платіж карткою не пройшов.,declined_card_payment,My card payment didn't go through.
+156,"Коли я хотів заплатити в магазині, картка не спрацювала",declined_card_payment,When I tried to pay in a store my card din't work
+157,Чому ви відхиляєте мою картку?,declined_card_payment,Why would you decline my card?
+158,Оплата карткою була неуспішною.,declined_card_payment,My card payment was not successful.
+159,Мій платіж карткою не був відхилений,declined_card_payment,My card payment wasn't declined
+160,Картка не працювала в магазині.,declined_card_payment,My card would not work at a shop.
+161,Як платіж може бути відхилений,declined_card_payment,How can a payment be declined
+162,"Що робити, якщо оплата карткою не працює?",declined_card_payment,If my card payment isn't working what do I do?
+163,Я не зміг розрахуватися карткою,declined_card_payment,I couldn't pay with my card
+164,Мені відмовили в оплаті карткою. Чому?,declined_card_payment,I had a decline on my card. Why?
+165,Платіж за карткою не проходить.,declined_card_payment,My card payment did not go through.
+166,Мій платіж відхиляли кілька разів. Допоможете?,declined_card_payment,My payment has been declined several times. Can you help me?
+167,Чому відхиляються всі мої платежі карткою?,declined_card_payment,Why are all my card payments being declined?
+168,"На рахунку достатньо грошей, то чому картку відхиляють?",declined_card_payment,"I have enough money in my account, so why is my card being declined?"
+169,З якої причини мій платіж не прийняли?,declined_card_payment,What is the reason my payment was not accepted?
+170,Моєю карткою не вдалося заплатити в магазині.,declined_card_payment,My card couldn't pay in a shop.
+171,Ви відхилили мій платіж.,declined_card_payment,You have declined my payment.
+172,Мій платіж відхилили,declined_card_payment,My payment was declined
+173,З якої причини могли відхилити мою платіжну картку?,declined_card_payment,What could the reason be that my payment card was declined?
+174,"Намагався заплатити карткою, і не вийшло",declined_card_payment,I tried to pay with my card and it didn't work
+175,"Не розумію, чому моя картка не спрацювала",declined_card_payment,I'm not sure why my card didn't work
+176,"Платіж карткою відхилено. Повідомте, будь ласка, чому.",declined_card_payment,The card payment is declined. Please inform me why.
+177,"Картка не спрацювала, коли я робив покупки в магазині",declined_card_payment,My card failed to work when I was shopping in a store
+178,чому я не зміг скористатися карткою в магазині?,declined_card_payment,why couldn't I use my card at a store?
+179,"Чому картку відхиляють щоразу, коли я намагаюся нею скористатися?",declined_card_payment,Can you tell me why my card keeps getting declined every time I try to use it?
+180,"Вітаю, з моєю карткою все гаразд? Постійно отримую повідомлення «відхилено».",declined_card_payment,"Hi, is everything in good standing with my card? I am receiving multiple ""decline"" messages."
+181,Банкомат не віддає мої гроші.,declined_cash_withdrawal,The ATM wouldn't let me have my money.
+182,"Банкомат, мабуть, не працює? Не зміг отримати кошти з рахунку.",declined_cash_withdrawal,ATM apparently not working? Couldn't access funds in my account?
+183,Чому моє зняття готівки в банкоматі скасовано?,declined_cash_withdrawal,Why was my ATM withdrawal cancelled?
+184,Чому банкомат не видав мені гроші?,declined_cash_withdrawal,Why wouldn't the ATM give me my money?
+185,Зняття готівки в банкоматі скасували,declined_cash_withdrawal,My ATM withdrawal was cancelled
+186,Не вдалося змусити банкомат працювати,declined_cash_withdrawal,I could not get the ATM to work
+187,Картка відхилила зняття готівки. Чому?,declined_cash_withdrawal,My card rejected a cash withdrawal. Why?
+188,Чому я не можу зняти готівку?,declined_cash_withdrawal,Why am I unable to withdrawal cash?
+189,Банкомат не дав мені отримати готівку,declined_cash_withdrawal,The ATM didnt let me get cash
+190,Чому я не зміг отримати готівку в банкоматі?,declined_cash_withdrawal,Why was I not able to get cash from the ATM?
+191,Чому в мене не виходить зняти готівку в банкоматі?,declined_cash_withdrawal,Why can I not get cash from the ATM?
+192,"який у мене місячний ліміт витрат, бо банкомат відмовив мені у видачі грошей",declined_cash_withdrawal,what is my monthly spending limit because i was refused my money at an atm
+193,"Пробував зняти гроші в банкоматі, але він не дозволив.",declined_cash_withdrawal,I tried to pull cash from an ATM but it wouldn't let me.
+194,"неприпустимо. Я застряг без готівки, бо банкомат не видав жодної копійки!",declined_cash_withdrawal,totally unacceptable. I'm stranded with no cash because the ATM wouldn't give me any money!
+195,Моя картка зламана? Не можу зняти готівку в банкоматі,declined_cash_withdrawal,Is my card broken? I can't get cash out of the ATM
+196,Моя картка взагалі працює? Я користуюся нею вперше,declined_cash_withdrawal,Is my card actually working? It's the first time I tried using it
+197,Чому раптом почали відхиляти зняття готівки?,declined_cash_withdrawal,Why are my withdrawals suddenly being declined?
+198,Не можу зняти гроші,declined_cash_withdrawal,I can't withdraw money
+199,"Хотів зняти готівку в банкоматі, але мені відмовили",declined_cash_withdrawal,I attempted to get cash in the ATM but I was denied
+200,Чому мені не вдалося зняти гроші з банкомата?,declined_cash_withdrawal,Why couldn't I get cash from an ATM?
+201,Не можу добитися від банкомата готівки,declined_cash_withdrawal,I can't get the ATM to give me any cash
+202,Чому мені заблокували зняття грошей у банкоматі?,declined_cash_withdrawal,Why was I blocked from withdrawing from the ATM?
+203,"Спробував зняти готівку, а мені відхилили!",declined_cash_withdrawal,"I tried to withdraw cash, but got declined!"
+204,"Прийшов зняти готівку, і операцію відхилили!",declined_cash_withdrawal,"When I went to get cash, it was declined!"
+205,Банкомат не видавав готівку,declined_cash_withdrawal,The atm wouldn't give out cash
+206,Банкомат не дозволив мені зняти готівку.,declined_cash_withdrawal,The ATM wouldn't let me withdraw cash.
+207,Не можу отримати гроші в банкоматі. Картка точно працює? Користуюся нею вперше,declined_cash_withdrawal,I can't get money out of the ATM. Is my card actually working? It's the first time I tried using it
+208,Картка не дає мені зняти гроші.,declined_cash_withdrawal,My card won't let me withdraw money.
+209,Чому моє зняття відхилено,declined_cash_withdrawal,Why was my withdrawal declined
+210,Чому банкомат не дав мені готівку?,declined_cash_withdrawal,Why wouldn't the ATM give me cash?
+211,"Є платіж, за який з мене стягнули двічі.",transaction_charged_twice,There is a payment that I was charged two times for.
+212,Один із моїх платежів подвоївся,transaction_charged_twice,One of my payments was doubled
+213,Чому з мене двічі списали за одне й те саме?,transaction_charged_twice,Why was I charged twice for the same thing?
+214,З мене списали подвійну суму,transaction_charged_twice,I have been double charged
+215,Чому списали двічі?,transaction_charged_twice,Why was I double charged?
+216,Чому з мене взяли гроші за товар двічі!,transaction_charged_twice,Why was I charged twice for my item!
+217,"За ресторан списали двічі, можете скасувати друге списання?",transaction_charged_twice,"I was charged twice for a restaurant, can you take the second charge off?"
+218,Чому в мене два списання? Має бути лише одне.,transaction_charged_twice,Why do I have two charges It should only be one charge?
+219,"До кого звернутися, щоб вирішити питання з дубльованим списанням у виписці?",transaction_charged_twice,Who should I talk to or go to resolve a duplicate charge on my statement?
+220,З мене двічі взяли гроші за ту саму річ!,transaction_charged_twice,I have been charged twice for the same thing!
+221,Чому та сама операція відображається кілька разів?,transaction_charged_twice,Why does the same transaction appear multiple times?
+222,"У мене є платіж, який показано двічі",transaction_charged_twice,I have a payment that shows twice
+223,"З ким говорити про операції, списані двічі?",transaction_charged_twice,Who do I talk to for transactions debited twice?
+224,У мене кілька однакових операцій,transaction_charged_twice,I have multiple of the same transaction
+225,Як скасувати дубльоване списання?,transaction_charged_twice,How do a reverse a duplicated charge?
+226,"Схоже, з мене двічі списали за одну операцію",transaction_charged_twice,It looks like I was charged twice for a single transaction
+227,Операція відображається більше одного разу.,transaction_charged_twice,A transaction is showing more than once.
+228,"Як оскаржити платіж за карткою? Схоже, я заплатив за те саме двічі.",transaction_charged_twice,How do I query a payment on my card? It looks like I have paid for the same thing twice.
+229,Чому за кілька операцій з мене списують подвійно?,transaction_charged_twice,Why am I getting double charged for multiple transactions?
+230,Чому за ту саму операцію списали більше одного разу?,transaction_charged_twice,Why have I been charged more than once for the same transaction?
+231,"Я зробив платіж, а він відображається двічі",transaction_charged_twice,I made a payment and it appears it is showing twice
+232,Чому з мене двічі беруть гроші за те саме?,transaction_charged_twice,Why am I being charged for the same thing twice?
+233,Як повернути гроші за дубльоване списання?,transaction_charged_twice,How do I get my money back for a duplicated charge?
+234,Операція показана кілька разів.,transaction_charged_twice,I have a transaction showing multiple times.
+235,З мене стягнули за одне й те саме двічі,transaction_charged_twice,I was charged for the same thing twice
+236,У рахунку те саме списання повторюється,transaction_charged_twice,My bill shows the same charge more than once
+237,Чому гроші за одну річ зняли двічі,transaction_charged_twice,Why did I get charged twice for the same thing
+238,З рахунку двічі списали гроші за одну покупку,transaction_charged_twice,My account was charged twice for one purchase
+239,Можете пояснити різний час операцій у моїй виписці?,transaction_charged_twice,Can you explain the various transaction times shown on my statement?
+240,З мене кілька разів списали за одну покупку,transaction_charged_twice,I was charged multiple times for one purchase
+241,"Я переказав гроші, а отримувач їх не бачить",transfer_not_received_by_recipient,I did a money transaction and the recipient doesn't see it
+242,"Досі чекаю, коли завершиться переказ.",transfer_not_received_by_recipient,Still waiting for transfer to be completed.
+243,"Я не знаю, де мій переказ.",transfer_not_received_by_recipient,I do not know where the transaction is.
+244,"чекаю вже 2 дні, поки переказ дійде на рахунок продавця, ще довго чекати?",transfer_not_received_by_recipient,"i've waited 2 days for a transfer to reach a retailers account, am i going to have to wait longer."
+245,Просто чекаю на завершення операції.,transfer_not_received_by_recipient,I am just waiting on the completion of the transaction.
+246,"Чому мій син не отримав переказ, який я йому надіслав?",transfer_not_received_by_recipient,Why hasn't my son received the transfer I sent to him earlier?
+247,"я випадково ввів дані свого продавця, що робити далі",transfer_not_received_by_recipient,"i accidentally entered in my retailers information, what should i do next"
+248,Чому отримувач може не бачити мого переказу,transfer_not_received_by_recipient,Is there a reason why a recipient might not see my money transaction
+249,Чому переказ так довго виконується!,transfer_not_received_by_recipient,Why is it taking so long for a transfer to complete!
+250,"Щойно переказав гроші, але в отримувача їх не видно",transfer_not_received_by_recipient,I just did a money transaction but its not showing they received it
+251,Чому кошти не перейшли іншому отримувачу?,transfer_not_received_by_recipient,Why did the funds not transfer to another recipient?
+252,Чому мій друг не отримав переказ?,transfer_not_received_by_recipient,Why hasn't my friend received the transaction?
+253,"Не бачу на рахунку переказу, який я зробив другові.",transfer_not_received_by_recipient,I don't see the transaction I made to a friend on my account.
+254,Скільки триває завершення операції?,transfer_not_received_by_recipient,What is the length of a transaction completion?
+255,Скільки чекати на гроші з мого переказу?,transfer_not_received_by_recipient,How long will it take to receive my money from my transfer transaction?
+256,Отримувач не отримав грошей,transfer_not_received_by_recipient,Recipient has not received the money
+257,Скільки йтиме мій останній переказ? Отримувачу гроші потрібні терміново.,transfer_not_received_by_recipient,How long will my most recent transfer take to go through? The recipient needs the money urgently.
+258,"Хвилююся, що переказ виконується надто довго.",transfer_not_received_by_recipient,I am worried that too much time has gone by for a transfer to be completed.
+259,"Я надіслав людині гроші, але вона їх ще не отримала",transfer_not_received_by_recipient,I sent money to someone but they haven't gotten it yet
+260,"Відправив платіж, а людина каже, що в неї його немає",transfer_not_received_by_recipient,"I sent a payment, but the person I sent it to says they don't have it"
+261,Чому грошовий переказ ще не надійшов?,transfer_not_received_by_recipient,Why hasn't the money transfer arrived yet?
+262,"Чому друг ще не отримав гроші, які я йому надіслав?",transfer_not_received_by_recipient,Why hasn't my friend received the money i sent them yet?
+263,де квитанція про мої гроші,transfer_not_received_by_recipient,wheres my money receipt
+264,"Отримувач не бачить грошового переказу, який я зробив",transfer_not_received_by_recipient,The recipient doesn't see the money transaction I made
+265,"Я просто чекаю, поки операція завершиться.",transfer_not_received_by_recipient,I am just waiting for the transaction to be completed.
+266,чому переказ другові затримується?,transfer_not_received_by_recipient,why has a transaction to a friend been delayed?
+267,Переказ другові так і не з'явився.,transfer_not_received_by_recipient,A transaction to a friend still hasn't shown up.
+268,"Чому переказ, який я зробив, ще не дійшов?",transfer_not_received_by_recipient,Why hasn't the transaction I did arrive yet?
+269,"Переказав гроші, але вони не дійшли.",transfer_not_received_by_recipient,I transferred some money but it hasn't arrived.
+270,"Коли людина, якій я надіслав гроші, їх побачить?",transfer_not_received_by_recipient,How long will it be before the person I sent money to is able to see it?
+271,Скільки максимум може йти переказ зі США на мій рахунок?,transfer_timing,What is the longest a US transfer should take to appear in my account?
+272,"Скільки мені чекати, поки гроші будуть на моєму рахунку?",transfer_timing,How long will I have to wait for my money to be in my account?
+273,Який орієнтовний час очікування переказів зі США?,transfer_timing,What is the estimated wait time for transfers from the US?
+274,"Якщо треба швидко переказати щось з Китаю, скільки це триває?",transfer_timing,"If I need to transfer something quick from China, how long does that take?"
+275,скільки йде переказ зі сша,transfer_timing,how long does a US transfer take
+276,Коли надійде мій переказ зі США?,transfer_timing,When will my transfer from the US get here?
+277,Як швидко можна зробити переказ з Китаю?,transfer_timing,How fast can I transfer something from China?
+278,Коли очікувати зарахування грошей на мій рахунок?,transfer_timing,When can I expect money to be transferred to my account?
+279,За який час гроші надходять на рахунок?,transfer_timing,What is the length of time for money to reach the account?
+280,Який приблизний час термінового переказу з Китаю?,transfer_timing,What is the estimated time on an urgent transfer from China?
+281,За скільки я отримаю свої гроші,transfer_timing,How long does it take to get my money
+282,Скільки триватиме терміновий переказ до Китаю?,transfer_timing,How long will it take to urgently transfer something to China?
+283,скільки в середньому йдуть перекази,transfer_timing,what is the average wait for transfers
+284,Коли переказ має надійти на мій рахунок?,transfer_timing,When can I expect the transfer to arrive in my account?
+285,Я переказав гроші зі США. Скільки це триває?,transfer_timing,"I transferred money from the US, How long does it take?"
+286,Мені треба швидко зробити переказ до Китаю. За скільки він дійде?,transfer_timing,I have to quickly transfer something to China. How long will it take to arrive there?
+287,Через скільки днів прийде мій переказ зі США?,transfer_timing,How many days until my US transfer arrives?
+288,Чи побачу я переказ на рахунку протягом тижня?,transfer_timing,Will I see the transfer in my account within the week?
+289,Потрібен швидкий переказ з Китаю. Приблизно скільки це займе?,transfer_timing,I need quickly transfer something from China. About how long will it take?
+290,"Скільки мені чекати, перш ніж переказ з'явиться на рахунку?",transfer_timing,How long should I have to wait before I see the transfer in my account?
+291,"Підкажіть, будь ласка, через скільки часу переказ стає доступним.",transfer_timing,Can you please tell me how long it takes for the transfer to be available.
+292,Скільки часу займе переказ зі США?,transfer_timing,How long will a transfer from the US take?
+293,За скільки гроші дійдуть до мого рахунку?,transfer_timing,How long will it take for the money to reach my account?
+294,"Скільки ще чекати, поки переказ потрапить на рахунок?",transfer_timing,How long am I to wait before the transfer gets to my account?
+295,Мені потрібен терміновий переказ із Китаю. Скільки він триватиме?,transfer_timing,I need a quick transfer from China. How long would that take?
+296,Скільки триває переказ зі США?,transfer_timing,How long does a transfer from the US take?
+297,"Щойно зробив переказ, але грошей на рахунку не бачу. Що таке?",transfer_timing,"I just did a transfer, but don't see the money in my account. What's up?"
+298,Коли мій переказ відобразиться на рахунку?,transfer_timing,When will my transfer post to my account?
+299,Які терміни надходження коштів на мій рахунок?,transfer_timing,What are the time frames for the money to be available in my account?
+300,Скільки часу потрібно на терміновий переказ із Китаю?,transfer_timing,How long does it take to make an urgent transfer from China?
+301,Як змінити PIN-код за кордоном?,change_pin,How do I change my PIN abroad?
+302,Мені треба змінити PIN картки на інше число,change_pin,I need to make my card PIN a different number
+303,"Як змінити PIN, якщо я зараз не в країні, а в Австрії?",change_pin,How can I change my PIN even though I'm out of the country in Austria at the moment?
+304,Чи можу я скинути PIN-код?,change_pin,Can I reset my PIN?
+305,"Якщо я захочу змінити PIN, як це зробити?",change_pin,"If I wanted to change my PIN, how would I do that?"
+306,"Куди йти, щоб змінити PIN?",change_pin,Where do I need to go to change my PIN?
+307,У яких банкоматах можна змінити PIN-код?,change_pin,At what cash machines can I change my PIN?
+308,Чи можу я змінити PIN у певних банкоматах?,change_pin,Am I able to change my PIN at certain cash machines?
+309,Чи можна змінити PIN з телефону?,change_pin,Can I change my PIN on my phone?
+310,"Якщо я хочу обрати новий PIN, що робити?",change_pin,If I want to select a new PIN what do I do?
+311,"Чи можу я змінити PIN, якщо захочу?",change_pin,Can I change my PIN if I want to?
+312,Допоможіть встановити новий PIN.,change_pin,Please help me set up a new PIN.
+313,Зміна PIN-коду,change_pin,Changing my PIN
+314,"Що треба зробити, щоб змінити пін?",change_pin,What do I have to do to change my pin?
+315,"Якщо я хочу змінити пін-код, чи можна зробити це прямо в банкоматі?",change_pin,If i want to change my pin number can I directly from an ATM?
+316,Чи маю я можливість змінити свій PIN-код?,change_pin,Is it possible for me to change my PIN number?
+317,"Які кроки потрібні, щоб змінити PIN?",change_pin,What steps do I have to take to change my PIN?
+318,Чи можу я змінити PIN?,change_pin,Can I change my PIN?
+319,Які банкомати дозволяють змінити пін?,change_pin,Which atms allow me to change my pin?
+320,"Підкажіть, де можна змінити PIN?",change_pin,Can you tell me where can change my PIN?
+321,"Чи є спеціальні банкомати, де можна змінити пін?",change_pin,Are their certain cash machines where I can change my pin?
+322,"Якщо я не в країні й мені треба змінити PIN, як це зробити?",change_pin,"If I am not in the country and I need to change my PIN, how can this be done?"
+323,"Як змінити PIN, не йдучи до банку?",change_pin,How can I change my PIN without going to the bank?
+324,Чи можна змінити PIN без візиту в банк?,change_pin,Can I change my PIN without going to a bank?
+325,"Я у відпустці в Іспанії, хтось підгледів мій пін… Можна змінити його в місцевому банкоматі?",change_pin,I am on vacation in Spain and think someone saw my pin when… Can I change it at a local ATM?
+326,Допоможіть змінити PIN.,change_pin,Help me change my PIN.
+327,Яка процедура зміни PIN-коду?,change_pin,What is the process to change my PIN?
+328,Чи можна змінити PIN без особистої присутності?,change_pin,Can I change my PIN without being physically present?
+329,"Думаю, мій пін став комусь відомий, що робити?",change_pin,"I think my pin has been compromised, what do I do?"
+330,Чи можна змінити PIN під час відпустки?,change_pin,Can I change my PIN on holiday?
+331,"Куди звертатися, щоб розблокувати PIN?",pin_blocked,Where do I go to unblock my PIN?
+332,Я забагато разів вводив пін.,pin_blocked,I attempted to enter my pin to many times.
+333,"Я сам себе заблокував, як розблокувати PIN-код?",pin_blocked,"I locked myself out of my account, how do I unblock my PIN?"
+334,Я вичерпав усі спроби введення PIN,pin_blocked,I have exceeded all my PIN tries
+335,Як мені розблокуватися?,pin_blocked,How do I get unblocked?
+336,"Що робити, якщо я використав усі спроби PIN-коду?",pin_blocked,What should I do if I have used all of my PIN tries?
+337,Мені потрібно розблокувати PIN.,pin_blocked,I need my PIN unlocked.
+338,"Я випадково перевищив кількість спроб PIN. Порадьте, що робити.",pin_blocked,I accidentally exceeded my PIN tries. Please advise.
+339,"Мене заблоковано, бо я ввів неправильний пін, потрібна допомога.",pin_blocked,"I am blocked now because I entered the wrong pin, need help."
+340,"Я забув PIN, і тепер він заблокований.",pin_blocked,I forgot my PIN and now it is blocked.
+341,"Що буде, якщо забагато разів ввести неправильний PIN?",pin_blocked,What if I type in the wrong PIN too many times?
+342,"Що робити, якщо мій PIN заблоковано?",pin_blocked,What do I do if my PIN was blocked?
+343,Я перевищив кількість спроб введення PIN-коду,pin_blocked,I have exceeded the number of PIN attempts
+344,Чи можна розблокувати пін через застосунок?,pin_blocked,Can I unblock my pin using the app?
+345,Я більше не можу пробувати вводити PIN.,pin_blocked,I cannot try my PIN anymore.
+346,"Я забув свій пін-код і тепер заблокований, допоможете увійти?",pin_blocked,I forgot what my pin number is and now am blocked can you help me get in?
+347,Примудрився сп'яну заблокувати картку :(( Допоможіть!,pin_blocked,I managed to drunken block my card :(( Help!
+348,"Забув пін, і мене заблокували. Можна десь його скинути?",pin_blocked,I forgot my pin and am blocked now. Can I reset it somewhere?
+349,Я забагато разів набрав неправильний пін і тепер заблокований.,pin_blocked,I punched in the wrong pin too many times and I'm locked out.
+350,"Забагато разів увів не той пін, і тепер він заблокований. Допоможете розблокувати?",pin_blocked,I put the wrong pin too many times and now it is blocked. Can you help me unblock it?
+351,"Хтось може пояснити, як розблокувати пін?",pin_blocked,Can someone assist me with explaining how I can unblock my pin?
+352,Як узагалі розблоковують пін?,pin_blocked,How do I go about unlocking a pin?
+353,"Я помилково заблокував картку, як її розблокувати?",pin_blocked,"I blocked my card by mistake, how do I unblock it?"
+354,Чи можна розблокувати PIN у застосунку?,pin_blocked,Can I unblock my PIN in the app?
+355,"PIN ввели неправильно, і тепер мене заблоковано. Розблокуйте, будь ласка.",pin_blocked,My PIN was entered wrong and now I am blocked. Please unblock.
+356,Я не можу знову ввести пін.,pin_blocked,I can't input my pin again.
+357,"Сп'яну наплутав з PIN-кодом, і банкомат забрав мою картку. Як її повернути?",pin_blocked,"While I was drunk, I goofed my PIN number and your machine ate my card. How can I get it back?"
+358,Я надто багато разів неправильно ввів пін.,pin_blocked,I entered my pin wrong too many times.
+359,"Забагато разів пробував PIN, і тепер картка не працює!",pin_blocked,I tried my PIN too many times and now my card won't work!
+360,Яка процедура розблокування PIN-коду?,pin_blocked,What is the procedure of unblocking my PIN?
